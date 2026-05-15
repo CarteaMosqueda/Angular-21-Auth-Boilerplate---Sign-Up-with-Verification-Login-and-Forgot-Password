@@ -2,21 +2,27 @@ import { NgModule } from '@angular/core';
 import { ReactiveFormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
-import { AdminRoutingModule } from './admin-routing.module';
-import { SubNavComponent } from './subnav.component';
+import { AccountRoutingModule } from './account-routing.module';
 import { LayoutComponent } from './layout.component';
-import { OverviewComponent } from './overview.component';
+import { LoginComponent } from './login.component';
+import { RegisterComponent } from './register.component';
+import { VerifyEmailComponent } from './verify-email.component';
+import { ForgotPasswordComponent } from './forgot-password.component';
+import { ResetPasswordComponent } from './reset-password.component';
 
 @NgModule({
     imports: [
         CommonModule,
         ReactiveFormsModule,
-        AdminRoutingModule
+        AccountRoutingModule
     ],
     declarations: [
-        SubNavComponent,
         LayoutComponent,
-        OverviewComponent
+        LoginComponent,
+        RegisterComponent,
+        VerifyEmailComponent,
+        ForgotPasswordComponent,
+        ResetPasswordComponent
     ]
 })
-export class AdminModule { }
+export class AccountModule { }
